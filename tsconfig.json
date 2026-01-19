@@ -19,6 +19,8 @@
       }
     ],
     "paths": {
+      "@/packages/nova-ui/*": ["./packages/nova-ui/*"],
+      "@nova-ui/*": ["./packages/nova-ui/*"],
       "@/*": ["./*"]
     }
   },
